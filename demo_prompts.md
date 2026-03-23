@@ -1,47 +1,47 @@
-# Demo Prompts
+# 演示提示词 (Demo Prompts)
 
-## CartoRally
+## 卡丁车拉力赛 (CartoRally)
 
 ```text
-Top-down racing game with a stylized topographic map aesthetic. Terrain rendered with visible contour lines following elevation changes, spaced tighter on steep slopes and wider on flat areas. Muted earthy color palette: cream/parchment base, sage green for lowlands, tan/brown for mid-elevation, grey-white for peaks. The racing track is a bold saturated line (burnt orange or red) cutting through the terrain, with subtle road markings. Trees represented as simplified symbolic markers — small clustered circles in dark green, like map legend symbols. Mountain border walls rendered as dense contour bundles with hatch shading. Subtle paper texture overlay across the entire scene. Elevation communicated through both 3D geometry and contour line density. Clean, minimal, highly readable. Visual references: topographic hiking maps, ordnance survey maps, vintage cartography with a modern minimal twist.
-Terrain is a heightmap with distinct elevation changes — rolling hills create natural ramps where the car launches into the air and lands with impact. Track conforms to the terrain surface, following contours over hills and through valleys. Car physics emphasize verticality: visible airtime on crests, shadow separation from ground during jumps, suspension compression on landing. High mountain walls enclose the scene as natural borders. Closed-loop circuit with a natural winding layout through varied elevation.
+具有风格化地形图美学的俯视赛车游戏。地形渲染带有随海拔变化而显示的可见等高线，在陡坡上更密集，在平坦区域更稀疏。柔和的大地色调：以奶油色/羊皮纸色为底色，低地使用灰绿色，中海拔使用黄褐色/棕色，山峰使用灰白色。赛道是一条醒目的饱和色线条（深橙色或红色）穿过地形，带有微妙的道路标记。树木表现为简化的符号标记——深绿色的小簇圆圈，就像地图图例符号。山脉边界墙被渲染为密集的带有剖面线阴影的等高线束。整个场景上覆盖着微妙的纸张纹理叠加层。海拔通过 3D 几何结构和等高线密度双重表达。干净、极简、高度可辨识。视觉参考：地形徒步地图、地形测量图、具有现代极简风格的复古地图学。
+地形是一个具有明显海拔变化的高度图——连绵起伏的山丘形成了天然的坡道，赛车可以在此跃入空中并伴随冲击力着陆。赛道贴合地形表面，顺着等高线翻越山丘穿过山谷。赛车物理特性强调垂直维度：在坡顶能明显看到滞空时间，跳跃时产生阴影与地面的分离现象，着陆时会有悬挂系统压缩的表现。高耸的山壁围合场景形成天然的边界。这是一条在多变地形中自然蜿蜒布局的闭环赛道。
 ```
 
-## Ultra Realistic Nature Scene
+## 超真实自然场景 (Ultra Realistic Nature Scene)
 
 ```text
-Generate a serene riverbank nature scene combining HQ 3D models with procedural shaders.
-Scene elements:
-River with shader-based water (reflection, refraction, flow, edge foam)
-Riverbank with shader-blended ground (grass/dirt/mud transition)
-Procedural grass with wind-animated vertex shaders
-One tree — modeled trunk/branches, shader-driven leaf cards with wind sway and translucency
-Forest backdrop behind the river (simple tree silhouettes or billboard impostors)
-Old small wooden boat (3D model, weathered look)
-Fallen log on the bank (3D model)
-Technical split:
-Models: boat, log, tree trunk/branches, rocks
-Shaders: water surface, grass, leaves, ground blending, wind animation
-Visual targets: Natural lighting (directional sun + ambient), soft shadows, subtle fog/atmosphere for depth.
+生成一个宁静的河岸自然场景，结合高质量 3D 模型和程序化着色器。
+场景元素：
+带有基于着色器水体效果的河流（反射、折射、水流、边缘水泡）
+带有基于着色器地面混合效果的河岸（草/土/泥的过渡）
+带有风动顶点着色器动画的程序化草地
+一棵树——经过建模的树干/树枝，着色器驱动的带风摆动和半透明质感的树叶面片
+河流后方的森林背景（简单的树木剪影或布告板广告牌效果）
+一艘陈旧的木制小船（3D 模型，具有风化的外观）
+岸上倒下的原木（3D 模型）
+技术拆分：
+模型类：船、原木、树干/树枝、岩石
+着色器类：水面、草地、树叶、地面混合、风力动画
+视觉目标：自然光照（定向阳光 + 环境光），柔和阴影，表示深度的微妙雾气/大气效果。
 ```
 
-## Amsterdam Cyclist
+## 阿姆斯特丹骑行者 (Amsterdam Cyclist)
 
 ```text
-A 2D side-scrolling cyclist game, left to right, with lane switching, slow and relaxed in pace. You ride through Amsterdam on a red bike lane — 4 horizontal lanes stacked vertically: two bottom lanes for your direction, two top lanes with oncoming traffic. Tourists jump onto the bike lane from gray sidewalks (top and bottom edges) as obstacles; three caricature types: the Selfie Walker (phone up, completely oblivious), the Lost Map Reader (spinning confused, giant map unfolded), and the Tulip Hauler (struggling to see past a comically huge bouquet of tulips, drifting blindly). You dodge by switching lanes vertically; moving into oncoming lanes risks hitting approaching cyclists — the core risk/reward. Lane switching is discrete with smooth lerp, max speed caps at 25 km/h — the vibe is chill Amsterdam cruising that slowly gets chaotic.
-Three-layer parallax: canal water at the bottom scrolls fastest, road/bike lanes at medium speed, townhouse facades along the top slowest. The canal is visually rich — animated dark water with ripple highlights, and varied boats drifting past: classic sloepen with passengers, houseboats with rooftop plants, tourist canal boats, an occasional rower. Boats vary in size and speed, some overlapping — pure eye candy, no interaction. Road markings (dashed center line, bike symbols, arrows) are baked into the road tile texture, not separate objects. Sidewalks have a subtle brick pattern. All sprites stay small (~250px) with bold simple shapes, thick outlines, flat filled colors — chunky and iconic, readable at a glance.
-The cyclist has a pedaling animation loop. Each tourist type has a distinct animation: Selfie Walker shuffling with phone raised, Map Reader spinning in place, Tulip Hauler swaying with the bouquet bobbing. Art style: flat colored sprite illustrations, clean and cartoony. HUD shows distance and speed; game over screen with final score and restart. Controls: W/S or Up/Down to switch lanes. No coins or power-ups — just survival as tourist density gradually increases.
+一款 2D 横向卷轴骑行游戏，从左到右，带有变道功能，节奏缓慢而轻松。你在一条红色的自行车道上穿越阿姆斯特丹——4 条水平排列的垂直车道：底部的两条车道适合你的前进方向，顶部的两条车道有迎面而来的交通。游客不时从灰色的人行道（顶部和底部边缘）跳到自行车道上作为障碍物；有三种漫画风格的类型：自拍漫步者（举着手机，完全顾不上其他）、迷路的看地图者（原地打转，拿着巨大的展开地图），以及搬运郁金香的人（由于抱着一大束巨大的郁金香而看不清前方，盲目漂移）。你通过垂直切换车道来躲避；变入迎面而来的车道有撞击对面骑行者的风险——这是核心的风险/回报机制。通过平滑插值进行离散车道切换，最高速度上限为 25 km/h ——游戏氛围是慵懒的阿姆斯特丹巡游，并慢慢变得混乱。
+三层视差效果：底部的运河水域滚动得最快，道路/自行车道以中等速度移动，顶部沿线的联排别墅外墙移动得最慢。运河视觉效果丰富——带有波纹高光的动态深水流，各类随机漂过的船只：搭载乘客的经典小艇、带有屋顶植物的船屋、旅游运河船，偶尔还有赛艇。船只的大小和速度各异，有一些会重叠——纯粹的视觉享受，没有交互。道路标记（虚线中心线、自行车符号、箭头）被烘焙到道路瓦片纹理中，不是独立物体。人行道具有微妙的砖块图案。所有精灵图保持在较小的尺寸（约 250px），带有粗体简单形状、粗轮廓线、平涂填色——块状且具标志性，一目了然。
+骑行者有一个踩踏板的动画循环。每种游客类型都有独特的动画：自拍漫步者举着手机拖着步子，看地图者原地打转，搬运植物者伴随花束晃动摇摆。艺术风格：平涂彩色雪碧图插画，干净且带卡通感。HUD 显示距离和速度；游戏结束屏幕会显示最终得分和重新开始。控制：W/S 或上/下用于变道。没有硬币或强化道具——单纯在游客密度逐渐增加的环境中生存下来。
 ```
 
-## 3D Alpine Snowboard Simulator
+## 3D 高山单板滑雪模拟器 (3D Alpine Snowboard Simulator)
 
 ```text
-A downhill snowboarding game set in an Alpine ski resort.
-World: A long slope descending with gentle undulations. A curvy groomed track winds down the center, flanked by powder snow zones on both sides — visually distinct, and entering them heavily dampens speed. Scattered along the track are ramp-shaped kickers that launch the rider airborne when hit with speed.
-Obstacles: Slow-moving skiers (simple figures) drift downhill on the track. Snowy pine trees with white snow caps line the edges and occasionally encroach onto the track. Collision with either means crash and game over with restart option.
-Snowboard physics — the core feel: The rider stands sideways on a board. Left/Right input carves by tilting onto the heel edge or toe edge — lean the whole model into the turn and gradually arc the heading. Turns should feel carved with angular momentum, not instant snaps. Sharper carves scrub more speed. No input means neutral glide with gravity acceleration. Airborne means preserve momentum plus gravity.
-Snow spray: Sharp carves spawn a burst of white particles fanning out from the board's outside edge, rising slightly and fading quickly. Harder carve means bigger spray. This should feel satisfying and punchy.
-Camera: Third-person chase cam behind and above the rider, smooth-following with slight lag, gently swinging on turns.
-Scenery: Panorama image. At the bottom of the slope, a charming Alpine village — clustered wooden chalets with snowy roofs, a small church steeple. Behind it, jagged snow-capped mountain peaks on the horizon. Clear winter blue sky with warm sun glow on one side. Directional sunlight with soft shadows.
-HUD: Speed, run timer. Minimal, not intrusive.
+一款背景设定在阿尔卑斯滑雪胜地的高山单板滑雪游戏。
+世界：一个带有平缓起伏的长下坡。一条蜿蜒的已压雪的赛道顺着中心往下，两侧是被鲜明区分的粉雪区——进入其中会大幅减慢速度。赛道沿途散布着坡道形状的跳台，在带速度冲上时会让滑手腾空。
+障碍物：移动缓慢的滑雪者（简单的形象）在赛道上向下漂移。边缘排列着顶着白雪帽的针叶树，偶尔会侵入赛道。撞上两者都意味着碰撞并伴随重新开始选项的游戏结束。
+单板滑雪物理学——核心手感：滑手侧身站在板上。左/右输入通过倾斜到脚跟刃或脚趾刃来转弯刻滑——使整个模型倾斜进入转弯并逐渐切出弧形方向。转弯应能感觉到带有角动量的刻滑感，而不是瞬间转折。更急的刻滑会带来更多速度损失。没有输入意味着随重力加速的中立滑行。腾空意味着保持动量加重力。
+雪雾喷溅：急转刻滑会产生从滑板外刃呈扇形喷出的白雪颗粒爆发现象，轻轻升起并迅速消散。更狠的刻滑意味着更大的喷溅。这应该具有令人满足的冲击力。
+相机：在滑手后方和上方的第三人称追尾视角相机，平滑地带轻微延迟跟踪，转弯时轻轻摆动。
+风景：全景图像。在这个坡道的底部，是一个迷人的高山村庄——拥挤的带雪顶的木制小木屋，一个小教堂的尖顶。在它后面，地平线上有锯齿状的白雪覆盖的山峰。晴朗冬季的蓝天，一侧有温暖的阳光光晕。定向阳光带有柔和的阴影。
+HUD：速度、滑行计时器。极简，不打扰人。
 ```

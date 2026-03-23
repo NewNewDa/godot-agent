@@ -1,6 +1,17 @@
 .claude/
 **/__pycache__
 
-# Generated reference docs (recreated by ensure_doc_api.sh)
+# Godot 4 specific ignores
+.godot/
+*.tmp
+*.log
+editor_log.txt
+test_log.txt
+
+# OS specific ignores
+.DS_Store
+
+# Generated reference docs
 skills/gdscript-doc/doc_source/
 skills/gdscript-doc/doc_api/
+

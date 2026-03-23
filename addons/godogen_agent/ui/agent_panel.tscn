@@ -1,0 +1,118 @@
+[gd_scene load_steps=2 format=3 uid="uid://agent_panel"]
+
+[ext_resource type="Script" path="res://addons/godogen_agent/ui/agent_panel.gd" id="1"]
+
+[node name="AgentPanel" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Panel" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Panel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Header" type="PanelContainer" parent="Panel/VBox"]
+layout_mode = 2
+
+[node name="HBox" type="HBoxContainer" parent="Panel/VBox/Header"]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Panel/VBox/Header/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "🤖 Godogen Agent"
+horizontal_alignment = 1
+
+[node name="Logo" type="TextureRect" parent="Panel/VBox/Header/HBox"]
+visible = false
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ApiConfig" type="PanelContainer" parent="Panel/VBox"]
+layout_mode = 2
+
+[node name="ApiConfigVBox" type="VBoxContainer" parent="Panel/VBox/ApiConfig"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="ProviderHBox" type="HBoxContainer" parent="Panel/VBox/ApiConfig/ApiConfigVBox"]
+layout_mode = 2
+
+[node name="ProviderLabel" type="Label" parent="Panel/VBox/ApiConfig/ApiConfigVBox/ProviderHBox"]
+layout_mode = 2
+text = "Provider:"
+
+[node name="ProviderSelect" type="OptionButton" parent="Panel/VBox/ApiConfig/ApiConfigVBox/ProviderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+selected = 0
+item_count = 2
+popup/item_0/text = "Google (Gemini)"
+popup/item_0/id = 0
+popup/item_1/text = "Claude Code (Anthropic)"
+popup/item_1/id = 1
+
+[node name="ApiKeyHBox" type="HBoxContainer" parent="Panel/VBox/ApiConfig/ApiConfigVBox"]
+layout_mode = 2
+
+[node name="ApiKeyLabel" type="Label" parent="Panel/VBox/ApiConfig/ApiConfigVBox/ApiKeyHBox"]
+layout_mode = 2
+text = "API Key:"
+
+[node name="ApiKeyInput" type="LineEdit" parent="Panel/VBox/ApiConfig/ApiConfigVBox/ApiKeyHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Enter API Key..."
+secret = true
+
+[node name="ChatScroll" type="ScrollContainer" parent="Panel/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="ChatContainer" type="VBoxContainer" parent="Panel/VBox/ChatScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="InputContainer" type="HBoxContainer" parent="Panel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="InputField" type="TextEdit" parent="Panel/VBox/InputContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Type a message or command..."
+wrap_mode = 1
+
+[node name="SendButton" type="Button" parent="Panel/VBox/InputContainer"]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+text = "Send"
+
+[node name="ClearButton" type="Button" parent="Panel/VBox/InputContainer"]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+tooltip_text = "Clear chat"
+text = "🗑"
+
+[node name="StatusBar" type="PanelContainer" parent="Panel/VBox"]
+layout_mode = 2
+
+[node name="StatusLabel" type="Label" parent="Panel/VBox/StatusBar"]
+layout_mode = 2
+text = "Ready"
+horizontal_alignment = 1
